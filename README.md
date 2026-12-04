@@ -1,6 +1,6 @@
 # Hey, I'm LeePatrick 👋
 
-**Cloud Native Architect & Delivery Director** at [Onix](https://www.onixnet.com) — a top-tier Google Cloud Partner
+**VP of Engineering, Applied AI & Platform** at [Onix](https://www.onixnet.com) — a top-tier Google Cloud Partner
 
 I help enterprise customers migrate to Google Cloud and modernize their data platforms. Before Onix, I led engineering teams building connected vehicle platforms at Canoo, scaled e-commerce infrastructure at Goop, and managed global infrastructure for Apple's creative agency.
 
